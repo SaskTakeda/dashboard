@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Venda</title>
+    <link rel="stylesheet" href="{% static 'vendas/add_venda.css' %}">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Adicionar Nova Venda</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Salvar Venda</button>
+        </form>
+    </div>
+</body>
+</html>
